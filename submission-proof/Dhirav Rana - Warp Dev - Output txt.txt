@@ -1,0 +1,47 @@
+PS C:\Users\ranad\Dhirav Rana - Warp Dev> cd "C:\Users\ranad\Dhirav Rana - Warp Dev"
+PS C:\Users\ranad\Dhirav Rana - Warp Dev> .\.venv\Scripts\python -m warp_assessment smoke --cv assets\CV.pdf --name "Name" --surname "Surname" --email "email@domain.com"
+Starting smoke check (auth brute force + package + zip validation)...
+Using CV: assets\CV.pdf
+Generating dictionary...
+Cracking password (this may take a bit depending on network)...
+Trying candidate 1/1296: password
+Trying candidate 51/1296: pas5woRd
+Trying candidate 101/1296: paSSwOrd
+Trying candidate 151/1296: pa5swORd
+Trying candidate 201/1296: pa55w0rd
+Trying candidate 251/1296: pAsSw0Rd
+Trying candidate 301/1296: pASsWord
+Trying candidate 351/1296: pAS5WoRd
+Trying candidate 401/1296: pA5SWOrd
+Trying candidate 451/1296: p@ssWORd
+Trying candidate 501/1296: p@s5W0rd
+Trying candidate 551/1296: p@SSW0Rd
+Trying candidate 601/1296: p@5Sword
+Trying candidate 651/1296: PasswoRd
+Trying candidate 701/1296: Pas5wOrd
+Trying candidate 751/1296: PaSSwORd
+Trying candidate 801/1296: Pa5sw0rd
+Packaging submission zip...
+Building upload payload (dry-run; no request sent)...
+Inspecting zip contents...
+I ran a smoke check.
+Password: Pa5SwOrD
+Temporary upload URL: https://recruitment.warpdevelopment.co.za/v2/api/upload/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dziN2Gz5oabhWoMPmnc
+  "ok": true,
+  "zip_path": "submission.zip",
+  "zip_size_bytes": 146588,
+  "has_cv": true,
+  "has_dict": true,
+  "has_package": true,
+  "has_readme": true,
+  "has_ai_notes": true
+}
+}
+PS C:\Users\ranad\Dhirav Rana - Warp Dev> .\.venv\Scripts\python -m warp_assessment submit --url "https://recruitment.warpdevelopment.co.za/v2/api/upload/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dzI1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dziN2Gz5oabhWoMPmnc" --zip submission.zip --name "@domain.com" --dry-runYourName" --surname "YourSurname" --email "you@domain.com" --dry-run
+Dry run complete. I did not send any request.                                                                                                                           ExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dziN2Gz5oabhWoMPmnc", "zip_path": "submission.zip", "base64_length"
+{"dry_run": true, "upload_url": "https://recruitment.warpdevelopment.co.za/v2/api/upload/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dziN2Gz5oabhWoMPmnc", "zip_path": "submission.zip", "base64_length": 195452}
+PS C:\Users\ranad\Dhirav Rana - Warp Dev> cd "C:\Users\ranad\Dhirav Rana - Warp Dev"                                                                                    I1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dz
+PS C:\Users\ranad\Dhirav Rana - Warp Dev> .\.venv\Scripts\python -m warp_assessment submit --url "https://recruitment.warpdevelopment.co.za/v2/api/upload/eyJhbGciOiJIUz@gmail.com" --yesI1NiIsInR5cCI6IkpXVCJ9.eyJTdWNjZXNzIjoidHJ1ZSIsImlhdCI6MTc2NTk2ODExMywiZXhwIjoxNzY1OTY5MDEzfQ.D3iQ__m6WOFyPPOuWTwi-Ml5dziN2Gz5oabhWoMPmnc" --zip submission.zip --name "Dhiray" --surname "Rana" --email "ranadhirav08@gmail.com" --yes
+Upload response status: 200
+{"message":"Success"}
+PS C:\Users\ranad\Dhirav Rana - Warp Dev>
